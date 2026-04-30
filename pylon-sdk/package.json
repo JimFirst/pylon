@@ -1,0 +1,21 @@
+{
+  "name": "pylon-sdk",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/pylon.js",
+  "module": "dist/pylon.esm.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "npm run build && concurrently \"rollup -c -w\" \"npm run serve\"",
+    "serve": "serve -s dist -l 0.0.0.0:3001"
+  },
+  "devDependencies": {
+    "@rollup/plugin-typescript": "^11.1.0",
+    "concurrently": "^8.2.0",
+    "rollup": "^4.0.0",
+    "serve": "^14.2.0",
+    "tslib": "^2.8.1",
+    "typescript": "^5.0.0"
+  }
+}
